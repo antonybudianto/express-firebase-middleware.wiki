@@ -5,7 +5,7 @@ If you have existing [Express](http://expressjs.com/) server and want to serve y
 The middleware can handle Firebase Authentication check for you, and if the token is valid, you will get the decoded token on the response.
     
 
-But if you just started using Firebase as serverless and want to start using server, you can look at [express-firebase starter](https://github.com/antonybudianto/express-firebase) which used this middleware
+If you just started using Firebase as serverless and want to start using server, you can look at [express-firebase starter](https://github.com/antonybudianto/express-firebase) which used this middleware
 
 ____
 
