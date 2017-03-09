@@ -10,5 +10,3 @@ The middleware can handle Firebase Authentication check for you, and if the toke
 If you just started using Firebase as serverless and want to start using server, you can look at [express-firebase starter](https://github.com/antonybudianto/express-firebase) which used this middleware
 
 ____
-
-If you have any specific needs, feel free to fork or copy/modify the middleware to your project.
